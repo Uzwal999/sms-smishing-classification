@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+scikit-learn
+wordcloud
+lime
+jupyter
+torch
+transformers
+datasets
+accelerate

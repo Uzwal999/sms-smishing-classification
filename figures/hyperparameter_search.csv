@@ -1,0 +1,27 @@
+model,text_version,setting,train_macroF1,val_macroF1
+Naive Bayes,clean_stop,alpha=0.01,0.9689,0.8726
+Naive Bayes,clean_stop,alpha=0.05,0.9651,0.8698
+Naive Bayes,clean_stop,alpha=0.1,0.9626,0.8787
+Naive Bayes,clean_stop,alpha=0.3,0.9503,0.8686
+Naive Bayes,clean_stop,alpha=0.5,0.9383,0.8729
+Naive Bayes,clean_stop,alpha=1.0,0.9071,0.8158
+Logistic Regression,clean_stop,C=0.5,0.9595,0.8942
+Logistic Regression,clean_stop,C=1,0.9732,0.8965
+Logistic Regression,clean_stop,C=2,0.9805,0.8925
+Logistic Regression,clean_stop,C=5,0.9926,0.8938
+Logistic Regression,clean_stop,C=10,0.9957,0.8917
+Logistic Regression,clean_stop,C=20,0.9962,0.8951
+Logistic Regression,clean_stop,C=50,0.998,0.8907
+Naive Bayes,clean_keep,alpha=0.01,0.9723,0.8925
+Naive Bayes,clean_keep,alpha=0.05,0.9687,0.897
+Naive Bayes,clean_keep,alpha=0.1,0.9642,0.8981
+Naive Bayes,clean_keep,alpha=0.3,0.9516,0.8674
+Naive Bayes,clean_keep,alpha=0.5,0.9325,0.8325
+Naive Bayes,clean_keep,alpha=1.0,0.8783,0.7799
+Logistic Regression,clean_keep,C=0.5,0.9679,0.896
+Logistic Regression,clean_keep,C=1,0.9782,0.8938
+Logistic Regression,clean_keep,C=2,0.9836,0.8932
+Logistic Regression,clean_keep,C=5,0.9938,0.9004
+Logistic Regression,clean_keep,C=10,0.9979,0.9004
+Logistic Regression,clean_keep,C=20,0.9984,0.8994
+Logistic Regression,clean_keep,C=50,0.9984,0.8949
